@@ -5,7 +5,7 @@ import { required } from '../../../fixtures/required'
 import { fixtureJobsAdvice, fixtureTicket } from '../../../fixtures/tickets'
 import { recordingTurns } from '../../../fixtures/turns'
 
-const model = { provider: Provider.claude, model: 'claude-opus-5-5' }
+const model = { provider: Provider.claude, model: 'claude-opus-5-6' }
 const signal = new AbortController().signal
 
 describe('Jobs model inputs', () => {

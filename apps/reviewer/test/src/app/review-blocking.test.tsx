@@ -66,7 +66,7 @@ function blockingReview(status: 'running' | 'partial' | 'complete', url = pull.u
     repository,
     urls: [url],
     primary: model,
-    companion: { provider: Provider.claude, model: 'claude-opus-5-5' },
+    companion: { provider: Provider.claude, model: 'claude-opus-5-6' },
     status,
     progress:
       status === 'partial'

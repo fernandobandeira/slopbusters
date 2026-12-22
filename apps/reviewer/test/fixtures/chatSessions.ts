@@ -6,7 +6,7 @@ import { fixturePull } from './pull'
 
 /** Finished review sessions of each persona about the fixture PR, for chats that continue them. */
 export const pull = fixturePull()
-export const claude = { provider: Provider.claude, model: 'claude-opus-5-5' }
+export const claude = { provider: Provider.claude, model: 'claude-opus-5-6' }
 export const codex = { provider: Provider.codex, model: 'gpt-5.5' }
 export const linusAdvice: LinusAdvice = {
   verdict: 'stack',

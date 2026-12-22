@@ -5,6 +5,9 @@ packages:
 minimumReleaseAge: 1440
 overrides:
   concurrently>shell-quote: 1.11.0
+  # Electron packaging and node-gyp still request older majors of these packages.
+  'plist@3': 5.2.2
+  'tar@7': 8.1.10
 onlyBuiltDependencies:
   - electron
   - esbuild

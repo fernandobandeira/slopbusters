@@ -23,7 +23,7 @@ vi.mock('../../../../server/features/jobs/ticketReview', () => ({
   foldAnswers: vi.fn(),
 }))
 const primary = { provider: Provider.codex, model: 'gpt-6.2-sol' }
-const companion = { provider: Provider.claude, model: 'claude-opus-5-5' }
+const companion = { provider: Provider.claude, model: 'claude-opus-5-6' }
 let directory: string
 let store: ReviewerStore
 let current: Ticket

@@ -94,7 +94,7 @@ describe('continuing a PR review in T3 Code', () => {
         threadId: chat.threadId,
         projectId: 'project-1',
         title: 'Linus · #128 Require editor permissions for project updates',
-        model: { instanceId: 'claudeAgent', model: 'claude-opus-5-5' },
+        model: { instanceId: 'claudeAgent', model: 'claude-opus-5-6' },
         branch: 'feature',
         worktreePath: '/engine/worktrees/feature',
         pullRequest: {

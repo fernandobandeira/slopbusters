@@ -33,7 +33,7 @@ function split(overrides: Partial<SplitSession> = {}): SplitSession {
     headSha: pull.headSha,
     baseSha: 'merge-base',
     primary: { provider: Provider.codex, model: 'gpt-6.2-sol' },
-    companion: { provider: Provider.claude, model: 'claude-opus-5-5' },
+    companion: { provider: Provider.claude, model: 'claude-opus-5-6' },
     status: 'running',
     progress: 'Secondary model reviewing the cut · turn 2…',
     createdAt: '',

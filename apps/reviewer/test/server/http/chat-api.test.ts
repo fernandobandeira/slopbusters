@@ -15,7 +15,7 @@ afterEach(() => {
   for (const path of directories.splice(0)) rmSync(path, { recursive: true, force: true })
 })
 
-const claude = { provider: Provider.claude, model: 'claude-opus-5-5' }
+const claude = { provider: Provider.claude, model: 'claude-opus-5-6' }
 
 function t3CodeHosts() {
   const startThread = vi.fn().mockResolvedValue(undefined)

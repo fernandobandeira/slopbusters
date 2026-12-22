@@ -23,7 +23,7 @@ function panel(status: PanelSession['status']): PanelSession {
     id: 'panel-1',
     repository: 'review-room/example',
     urls: [pull.url],
-    model: { provider: Provider.claude, model: 'claude-opus-5-5' },
+    model: { provider: Provider.claude, model: 'claude-opus-5-6' },
     reviewers: [
       { id: 'unclebob', name: 'Uncle Bob', maxFindings: 10 },
       { id: 'terminator', name: 'Terminator', maxFindings: 10 },

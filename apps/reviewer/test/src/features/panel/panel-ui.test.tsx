@@ -50,7 +50,7 @@ function session(): PanelSession {
     id: 'panel-1',
     repository: 'review-room/example',
     urls: [pull.url],
-    model: { provider: Provider.claude, model: 'claude-opus-5-5' },
+    model: { provider: Provider.claude, model: 'claude-opus-5-6' },
     reviewers: [
       { id: 'unclebob', name: 'Uncle Bob', maxFindings: 10 },
       { id: 'teammate:avery', name: 'Avery', skill: 'AveryReview', maxFindings: 16 },

@@ -48,7 +48,7 @@ beforeEach(async () => {
   data = mkdtempSync(join(tmpdir(), 'teammates-api-'))
   roots = temporarySkillRoots()
   const store = new ReviewerStore({ dataDirectory: data })
-  store.savePreferences({ organization: { provider: Provider.claude, model: 'claude-opus-5-5' } })
+  store.savePreferences({ organization: { provider: Provider.claude, model: 'claude-opus-5-6' } })
   store.close()
   app = await startReviewerServer({
     dataDirectory: data,
@@ -127,7 +127,7 @@ describe('the review panel over HTTP', () => {
         repository,
         urls: [pull.url],
         status: 'running',
-        model: { provider: Provider.claude, model: 'claude-opus-5-5' },
+        model: { provider: Provider.claude, model: 'claude-opus-5-6' },
         reviewers: [{ id: 'unclebob', name: 'Uncle Bob', maxFindings: 10 }],
         progress: 'Reviewing…',
         createdAt: '2026-10-01T00:00:00.000Z',

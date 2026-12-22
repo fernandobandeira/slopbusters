@@ -34,7 +34,7 @@ async function server() {
     github: { rest: offline, graphql: offline, paginate: offline },
   })
 }
-const organization = { provider: Provider.claude, model: 'claude-opus-5-5' }
+const organization = { provider: Provider.claude, model: 'claude-opus-5-6' }
 function put(url: string, body: unknown) {
   return fetch(url, {
     method: 'PUT',

@@ -28,7 +28,7 @@ beforeEach(() => {
   store = new ReviewerStore({ dataDirectory: directory })
   store.savePreferences({
     organization: { provider: Provider.codex, model: 'gpt-6.2-sol' },
-    companion: { provider: Provider.claude, model: 'claude-opus-5-5' },
+    companion: { provider: Provider.claude, model: 'claude-opus-5-6' },
   })
   resolve.mockResolvedValue(clean)
   publish.mockResolvedValue('resolved-sha')

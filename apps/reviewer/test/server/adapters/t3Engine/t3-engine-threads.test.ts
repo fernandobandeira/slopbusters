@@ -94,7 +94,7 @@ const chatStart = {
   threadId: 'thread-1',
   projectId: 'project-1',
   title: 'Linus · #42',
-  model: { instanceId: 'claudeAgent', model: 'claude-opus-5-5' },
+  model: { instanceId: 'claudeAgent', model: 'claude-opus-5-6' },
   branch: 'feature',
   worktreePath: '/worktree',
   pullRequest: { host: 'github.com', repository: 'Example/Project', number: 42, url },
@@ -140,7 +140,7 @@ it('creates, links, then starts the thread with commands the engine contract acc
   expect(commands[0]).toMatchObject({
     threadId: 'thread-1',
     projectId: 'project-1',
-    modelSelection: { instanceId: 'claudeAgent', model: 'claude-opus-5-5' },
+    modelSelection: { instanceId: 'claudeAgent', model: 'claude-opus-5-6' },
     runtimeMode: 'full-access',
     worktreePath: '/worktree',
     createdBy: 'user',
@@ -149,7 +149,7 @@ it('creates, links, then starts the thread with commands the engine contract acc
   expect(commands[2]).toMatchObject({
     text: '/slopbusters:linus Review PR #42',
     attachments: [],
-    modelSelection: { instanceId: 'claudeAgent', model: 'claude-opus-5-5' },
+    modelSelection: { instanceId: 'claudeAgent', model: 'claude-opus-5-6' },
     dispatchMode: { type: 'start_immediately' },
   })
 })

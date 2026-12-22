@@ -45,10 +45,10 @@ export const providerModels: Record<
 > = {
   [Provider.codex]: {
     review: { model: 'gpt-6.2-sol', label: 'Sol 6.2' },
-    judge: { model: 'gpt-6.2-astra', label: 'Astra 6.2' },
+    judge: { model: 'gpt-6.3-astra', label: 'Astra 6.3' },
   },
   [Provider.claude]: {
-    review: { model: 'claude-opus-5-5', label: 'Opus 5.5' },
+    review: { model: 'claude-opus-5-6', label: 'Opus 5.6' },
     judge: { model: 'claude-fable-5-2', label: 'Fable 5.2' },
   },
 }

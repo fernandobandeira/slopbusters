@@ -157,7 +157,7 @@ describe('a consistency check that stops', () => {
     const session = await finished(jobs, started.id)
 
     expect(stopped.error).toBe(
-      'The consistency check on gpt-6.2-astra failed. Retry continues from there.',
+      'The consistency check on gpt-6.3-astra failed. Retry continues from there.',
     )
     expect(requests.slice(before).map(isCheck)).toEqual([true])
     expect(session.results[0]?.grounding?.resolved?.[0]?.reverses?.earlier).toBe('e1')
@@ -177,7 +177,7 @@ describe('a consistency check that stops', () => {
     )
 
     expect(stopped.error).toBe(
-      'The consistency check on gpt-6.2-astra ran out of time after 10 minutes. Retry continues from there.',
+      'The consistency check on gpt-6.3-astra ran out of time after 10 minutes. Retry continues from there.',
     )
   })
 

@@ -13,7 +13,7 @@ import { fixturePull } from '../../../fixtures/pull'
 import { recordingTurns } from '../../../fixtures/turns'
 
 const primary = { provider: Provider.codex, model: 'gpt-6.2-sol' }
-const companion = { provider: Provider.claude, model: 'claude-opus-5-5' }
+const companion = { provider: Provider.claude, model: 'claude-opus-5-6' }
 const repository = 'review-room/example'
 const units = [
   {

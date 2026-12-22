@@ -46,7 +46,7 @@ afterEach(() => {
   for (const path of directories.splice(0)) rmSync(path, { recursive: true, force: true })
 })
 const primary = { provider: Provider.codex, model: 'gpt-6.2-sol' }
-const companion = { provider: Provider.claude, model: 'claude-opus-5-5' }
+const companion = { provider: Provider.claude, model: 'claude-opus-5-6' }
 const advice: LinusAdvice = {
   verdict: 'keep',
   reasoning: 'One logical change',

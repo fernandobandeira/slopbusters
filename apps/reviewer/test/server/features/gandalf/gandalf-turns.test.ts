@@ -11,7 +11,7 @@ import { recordingTurns } from '../../../fixtures/turns'
 import { approvalTurn, idleWorkspaceParts } from '../../../fixtures/gandalf'
 
 const primary = { provider: Provider.codex, model: 'gpt-6.2-sol' }
-const companion = { provider: Provider.claude, model: 'claude-opus-5-5' }
+const companion = { provider: Provider.claude, model: 'claude-opus-5-6' }
 const cleanup: (() => Promise<void> | void)[] = []
 afterEach(async () => {
   for (const step of cleanup.splice(0).reverse()) await step()

@@ -44,7 +44,7 @@ describe('linked tickets as review evidence', () => {
     const store = new ReviewerStore({ dataDirectory: directory })
     store.savePreferences({
       organization: { provider: Provider.codex, model: 'gpt-6.2-sol' },
-      companion: { provider: Provider.claude, model: 'claude-opus-5-5' },
+      companion: { provider: Provider.claude, model: 'claude-opus-5-6' },
     })
     vi.mocked(loadLinusSkill).mockResolvedValue('Linus')
     vi.mocked(reviewWithLinus).mockResolvedValue(keep)

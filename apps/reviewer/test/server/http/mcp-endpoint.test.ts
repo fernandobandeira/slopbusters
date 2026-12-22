@@ -56,7 +56,7 @@ beforeEach(() => {
   data = mkdtempSync(join(tmpdir(), 'mcp-endpoint-'))
   roots = temporarySkillRoots()
   const store = new ReviewerStore({ dataDirectory: data })
-  store.savePreferences({ organization: { provider: Provider.claude, model: 'claude-opus-5-5' } })
+  store.savePreferences({ organization: { provider: Provider.claude, model: 'claude-opus-5-6' } })
   store.close()
   vi.mocked(fetchPull).mockResolvedValue(fixturePull())
 })

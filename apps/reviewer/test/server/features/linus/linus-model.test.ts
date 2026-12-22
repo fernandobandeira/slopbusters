@@ -17,7 +17,7 @@ const advice: LinusAdvice = {
   steps: [{ text: 'Keep it together.', emotion: 'happy', target: 'overview', reference: '' }],
 }
 const primary = { provider: Provider.codex, model: 'gpt-6.2-sol' }
-const companion = { provider: Provider.claude, model: 'claude-opus-5-5' }
+const companion = { provider: Provider.claude, model: 'claude-opus-5-6' }
 const signal = new AbortController().signal
 
 describe('Linus model inputs', () => {

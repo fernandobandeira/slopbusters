@@ -36,7 +36,7 @@ const second: AgentRun = {
   ...first,
   id: 'secondary',
   url: 'https://github.com/example/project/pull/2',
-  model: { provider: Provider.claude, model: 'claude-opus-5-5' },
+  model: { provider: Provider.claude, model: 'claude-opus-5-6' },
   label: 'Secondary review',
   status: 'running',
 }
@@ -77,7 +77,7 @@ it('shows a running model card linked to its session', async () => {
       <AgentSessionCard sessionId="session" />
     </MemoryRouter>,
   )
-  const card = await screen.findByRole('link', { name: /^Claude Opus 5.5\s*running$/ })
+  const card = await screen.findByRole('link', { name: /^Claude Opus 5.6\s*running$/ })
   expect(card.getAttribute('href')).toBe('/sessions/session?repository=example%2Fproject')
 })
 it('opens the current pass and lets the user revisit a previous model run', async () => {
@@ -243,13 +243,13 @@ it.each(['gandalf', 'linus'] as const)(
       ),
     }
     render(<MemoryRouter>{companions[kind]}</MemoryRouter>)
-    const card = await screen.findByRole('link', { name: /Claude Opus 5.5/ })
+    const card = await screen.findByRole('link', { name: /Claude Opus 5.6/ })
     expect(card.closest('.gandalf-bubble, .linus-bubble')).not.toBeNull()
     expect(card.getAttribute('href')).toBe('/sessions/session?repository=example%2Fproject')
   },
 )
 it('names the grounding models the way settings does', () => {
-  expect(modelName({ provider: Provider.codex, model: 'gpt-6.2-astra' })).toBe('Astra 6.2')
+  expect(modelName({ provider: Provider.codex, model: 'gpt-6.3-astra' })).toBe('Astra 6.3')
   expect(modelName({ provider: Provider.claude, model: 'claude-fable-5-2' })).toBe('Fable 5.2')
 })
 

@@ -96,7 +96,7 @@ describe('organization before review', () => {
 
     expect(markup).not.toContain('fieldset')
     expect(markup).toContain('Organizing changes…')
-    expect(markup).toContain('claude-opus-5-5')
+    expect(markup).toContain('claude-opus-5-6')
     expect(markup).toContain('role="status"')
     expect(markup).toContain('Cancel')
   })
